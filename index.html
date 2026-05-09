@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEMBET: A Complete Guide to Online Gaming and Entertainment in Singapore</title>
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <meta name="bingbot" content="index, follow">
+  <link rel="icon" type="image/png" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4AOqzfsjYzAgZlBBSWjfsrPL3LufqnJGeY8qPFK0LBcDQ5sFhnlCDSYWbIee8jgrjmwO-wHoHexvj2qIk5BfzlRfVqeBfjSsEWqSqVWooA0jE_R-lmHP4ab1sv0lW2S67LHwVSFh2vTfdVM29kadGPfNwfpfjOjd797lisRFHUqYNemJ0koJvHFERfy0/s320/a%20copy.png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #C9A84C;
+      --gold-light: #E8C96A;
+      --gold-dark: #9B7A2E;
+      --dark: #0D0D0D;
+      --dark-2: #151515;
+      --dark-3: #1E1E1E;
+      --dark-4: #272727;
+      --text: #E8E4DC;
+      --text-muted: #9E9A91;
+      --accent: #2A6A4A;
+      --accent-light: #3D9E6E;
+      --border: rgba(201,168,76,0.2);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--dark);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: linear-gradient(135deg, #0D0D0D 0%, #1a1200 50%, #0D0D0D 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+    }
+
+    header img.logo {
+      height: 56px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 16px rgba(201,168,76,0.4));
+      transition: filter 0.3s;
+    }
+
+    header img.logo:hover {
+      filter: drop-shadow(0 0 24px rgba(201,168,76,0.7));
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(160deg, #0f0a00 0%, #1a1200 40%, #0a1a0f 100%);
+      text-align: center;
+      padding: 80px 40px 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 60% at 50% 30%, rgba(201,168,76,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.2s forwards;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 5vw, 52px);
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--text);
+      max-width: 800px;
+      margin: 0 auto 24px;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.4s forwards;
+    }
+
+    .hero h1 span { color: var(--gold); }
+
+    .hero-sub {
+      font-size: 15px;
+      color: var(--text-muted);
+      max-width: 580px;
+      margin: 0 auto;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.6s forwards;
+    }
+
+    .hero-divider {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 40px auto 0;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.8s forwards;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── MAIN ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    /* ── PAGE CARD ── */
+    .page-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 52px 56px;
+      margin: 48px 0;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 40px rgba(0,0,0,0.5);
+      animation: cardIn 0.5s ease both;
+    }
+
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .page-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-dark));
+    }
+
+    .page-number {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 28px;
+    }
+
+    .page-number::after {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+
+    /* ── TYPOGRAPHY ── */
+    .page-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(22px, 3.5vw, 32px);
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 20px;
+      line-height: 1.3;
+    }
+
+    .page-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--gold-light);
+      margin: 28px 0 12px;
+    }
+
+    .page-card p {
+      color: var(--text-muted);
+      font-size: 15.5px;
+      line-height: 1.85;
+      margin-bottom: 16px;
+    }
+
+    .page-card p:last-child { margin-bottom: 0; }
+
+    /* ── LISTS ── */
+    .page-card ul {
+      list-style: none;
+      margin: 12px 0 20px 0;
+      padding: 0;
+    }
+
+    .page-card ul li {
+      color: var(--text-muted);
+      font-size: 15px;
+      padding: 5px 0 5px 22px;
+      position: relative;
+      line-height: 1.7;
+    }
+
+    .page-card ul li::before {
+      content: '◆';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 8px;
+      top: 9px;
+    }
+
+    /* ── LINKS ── */
+    a {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px solid rgba(201,168,76,0.3);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    a:hover {
+      color: var(--gold-light);
+      border-color: var(--gold-light);
+    }
+
+    /* ── IMAGE ── */
+    .article-image {
+      width: 100%;
+      border-radius: 10px;
+      margin: 32px 0;
+      display: block;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+      object-fit: cover;
+    }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(201,168,76,0.07), rgba(42,106,74,0.07));
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+
+    .highlight-box p {
+      color: var(--text);
+      font-style: italic;
+      margin: 0;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark-2);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 48px 24px;
+    }
+
+    footer img.footer-logo {
+      height: 48px;
+      margin-bottom: 20px;
+      opacity: 0.85;
+      filter: drop-shadow(0 0 10px rgba(201,168,76,0.3));
+    }
+
+    .footer-tagline {
+      font-family: 'Playfair Display', serif;
+      font-size: 14px;
+      color: var(--gold);
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+
+    .footer-text {
+      font-size: 13px;
+      color: var(--text-muted);
+      max-width: 500px;
+      margin: 0 auto 24px;
+      line-height: 1.7;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .footer-links a {
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .footer-bottom {
+      font-size: 12px;
+      color: rgba(158,154,145,0.5);
+      border-top: 1px solid rgba(201,168,76,0.1);
+      padding-top: 20px;
+      margin-top: 8px;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .page-card { padding: 32px 24px; }
+      header { padding: 14px 20px; }
+      .hero { padding: 60px 20px 48px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="https://gembetasia.sg" rel="nofollow">
+      <img class="logo"
+           src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhd_cli3Ec8mXEvBuZlb7NsDn2kQXlBV-u-_-sWCxs7zM_CtFM-jNVdYPvAyoZ4Tv8WUkUfoMTunvpNsxPze5q4qj7zF0vKQuw2oVHK5ViEC2um3RzNuLN2MAIHT02z7VV3yKHDLG4-QlxrPebJDrFl9dPRaYi2Fima1HdCL7v2vzbbC0vSWyuf94BuggU/s320/a-2%20copy.png"
+           alt="GEMBET Logo" />
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-eyebrow">Complete Guide · Asia's Premier Gaming Platform</div>
+    <h1>GEMBET: <span>Online Gaming &amp; Entertainment</span> in Singapore</h1>
+    <p class="hero-sub">Discover why thousands of players across Asia choose GEMBET for thrilling slots, live casino experiences, and secure digital entertainment.</p>
+    <div class="hero-divider"></div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- PAGE 1 -->
+    <article class="page-card">
+      <div class="page-number">Page 01</div>
+      <h2>A Complete Guide to Online Gaming and Entertainment in Singapore</h2>
+      <p>Asian countries have seen incredible development in the online gaming sector, and Singapore has actually emerged as one of the main markets spearheading the digital entertainment revolution. <a href="https://gembetasia.sg" rel="dofollow"><strong>GEMBET</strong></a> is certainly one of the newer brands on the scene, and it has established itself as a great brand for its gaming experience, safety measures, and entertainment value. GEMBET continues to captivate the interest of gaming enthusiasts in the region, whether they're seeking thrilling slots, in-depth casino games, or a secure online platform.</p>
+      <p>Let's delve deeper into gembet, its features, gaming possibilities, advantages, safety and security, and the reasons why so many gamers are selecting <a href="https://gembetasia.sg" rel="dofollow"><strong>gembet asia</strong></a> as their top online gaming location.</p>
+      <h3>What Is GEMBET?</h3>
+      <p>GEMBET is an online gaming and entertainment website that enables visitors to experience a variety of casino-style games, slots, live dealer experiences, and digital entertainment services. The platform has been designed with modern technology and user convenience in mind, making it a popular choice among both experienced gamers and beginners.</p>
+      <p>The user-friendly interface, excellent customer support, and the wide variety of games have made <a href="https://gembetasia.sg" rel="dofollow"><strong>gembet singapore</strong></a> a popular choice among players. Players enjoy the ease with which they can play games from mobile devices and desktop computers, and have fun at any time and in any place.</p>
+    </article>
+
+    <!-- PAGE 2 -->
+    <article class="page-card">
+      <div class="page-number">Page 02</div>
+      <h2>Why GEMBET is Popular Across Asia</h2>
+      <p>Gembet asia's commitment to innovation and user satisfaction continues as online gaming evolves. The platform is continuously updated with new features to provide thrilling and hassle-free gaming experiences.</p>
+      <p>Gembet asia is a competitive market in Asian online gaming; however, there are a few key reasons that it has been successful.</p>
+      <h3>Wide Selection of Games</h3>
+      <p>The main attraction of <a href="https://gembetasia.sg" rel="dofollow"><strong>gembet casino</strong></a> is its wide variety of games. It offers a variety of games to suit every player, from classic casino games to modern slot machines.</p>
+      <p>Popular games are available in a variety of categories, such as:</p>
+      <ul>
+        <li>Online slots</li>
+        <li>Live casino games</li>
+        <li>Table games</li>
+        <li>Sports-style gaming options</li>
+        <li>Mobile-friendly entertainment</li>
+      </ul>
+      <p>Players have several game options, so they will never get bored.</p>
+      <h3>User-Friendly Interface</h3>
+      <p>Clean and intuitive design is crucial to any successful game website. GEMBET's core is delivering a seamless experience for all levels of use. The navigation is straightforward, enabling players to easily locate their preferred games and promotions. From a mobile device to a desktop, the interface is both accessible and responsive.</p>
+      <h3>Mobile Gaming Convenience</h3>
+      <p>Gamers nowadays want to play on platforms that are mobile-friendly. GEMBET is aware of this development and has adapted its services to the mobile devices of smartphones and tablets.</p>
+    </article>
+
+    <!-- PAGE 3 -->
+    <article class="page-card">
+      <div class="page-number">Page 03</div>
+      <img class="article-image"
+           src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha20-Xx0SvCFyWnE075GLK_ZSv46yIu5QAi7A2r9_67OpeAOMGlg2DTXJyWazZiIb2IUMYZS_crlZGSLyJ_xHhbSHRwDui7dTvW5RMBj_eAjbGcaafvdok7feu5Kne6Gkj3AE4GOh8w0vDTvrp53O0voEFVsKDmUblyhWaR4w8i0GTpFn-Bbm2sxDgKM8/w640-h426/1.png"
+           alt="GEMBET Online Gaming Platform" />
+      <h2>GEMBET Slot Games &amp; Mobile Play</h2>
+      <p><a href="https://gembetasia.sg" rel="dofollow"><strong>Gembet slot</strong></a> games can be played while users are commuting, on vacation, or when they have some free time. Mobile optimization boosts convenience and ensures continuous entertainment throughout devices.</p>
+      <h3>Discover the GEMBET Casino Features</h3>
+      <p>For gembet casino to be successful, it needs to offer a variety of features for players. These are all intended to enhance user engagement and make the game a fun experience.</p>
+      <h3>Live Casino Experience</h3>
+      <p>One of the most appealing features of online gambling today is known as live dealer games. GEMBET offers real-time casino gaming with live dealers and interactive gameplay.</p>
+      <p>Some of the most popular live casino games are:</p>
+      <ul>
+        <li>Blackjack</li>
+        <li>Roulette</li>
+        <li>Baccarat</li>
+        <li>Poker variations</li>
+      </ul>
+      <p>The immersive environment allows to recreate a traditional casino while keeping the convenience of online access.</p>
+      <h3>Secure Gaming Environment</h3>
+      <p>Online gaming users place a high importance on security. GEMBET employs cutting-edge technology and security measures to safeguard player information and transactions. Some of the reasons that many users like gembet singapore are because:</p>
+      <ul>
+        <li>Data encryption</li>
+        <li>Secure payment systems</li>
+        <li>Account protection</li>
+        <li>Responsible gaming practices</li>
+      </ul>
+    </article>
+
+    <!-- PAGE 4 -->
+    <article class="page-card">
+      <div class="page-number">Page 04</div>
+      <h2>Performance, Slots &amp; Gameplay Features</h2>
+      <p>A secure platform fosters a sense of trust among users, allowing them to play with peace of mind.</p>
+      <h3>Fast Access and Smooth Performance</h3>
+      <p>In the realm of online gaming, performance is key. The slow loading speed of a page or its game play can have a negative impact on user experience. GEMBET prioritizes providing:</p>
+      <ul>
+        <li>Fast game loading</li>
+        <li>Stable connections</li>
+        <li>Responsive design</li>
+        <li>Enjoy a seamless gaming experience on any device</li>
+      </ul>
+      <p>These performance enhancements contribute to the online entertainment platform's reliability, making it a more enjoyable place to view entertainment content.</p>
+      <h3>The GEMBET Slot Game Format is Gaining in Popularity</h3>
+      <p>Slot games remain a favorite amongst the online gaming industry and gembet slot games are one of the most enjoyed games on the platform.</p>
+      <h3>A Wide Selection of Themes and Styles</h3>
+      <p>Players enjoy slot games because of their diversity and entertainment value. GEMBET has a variety of slots with different themes, graphics and game mechanics. Some of the most popular slot themes are:</p>
+      <ul>
+        <li>Adventure-inspired slots</li>
+        <li>Fantasy-themed games</li>
+        <li>Classic fruit machines</li>
+        <li>Mythological adventures</li>
+        <li>Modern video slots</li>
+      </ul>
+      <p>There are so many options to keep players interested and entertained.</p>
+      <h3>Exciting Gameplay Features</h3>
+      <p>Many modern gembet slot games come with additional features that enhance the gameplay. Some common features include:</p>
+      <ul>
+        <li>Bonus rounds</li>
+        <li>Free spins</li>
+        <li>Multipliers</li>
+        <li>Progressive jackpots</li>
+        <li>Interactive animations</li>
+      </ul>
+    </article>
+
+    <!-- PAGE 5 -->
+    <article class="page-card">
+      <div class="page-number">Page 05</div>
+      <h2>Singapore's Growth &amp; Community Engagement</h2>
+      <p>All of these features add to the excitement and provide more exciting play options.</p>
+      <h3>Accessible for Beginners</h3>
+      <p>Another factor contributing to the popularity of gembet slot games is their simplicity. Slots are a great place to start if you're a new online gamer, as they are straightforward to understand. Meanwhile, more seasoned gamers can appreciate the higher level of the mechanics and gameplay features of a slot.</p>
+      <h3>GEMBET Singapore and Regional Growth</h3>
+      <p>The Singaporean online entertainment industry has experienced tremendous growth in recent years. With the continuous advancement of network accessibility and mobile technology, increasingly more and more individuals are venturing into digital gaming stages.</p>
+      <p>This growth has been beneficial to <a href="https://gembetasia.sg" rel="dofollow"><strong>gembet sg</strong></a>, who have provided:</p>
+      <ul>
+        <li>Reliable access</li>
+        <li>Modern gaming experiences</li>
+        <li>User-friendly technology</li>
+        <li>Competitive entertainment options</li>
+      </ul>
+      <p>The brand is also well known outside Singapore, contributing to the rise of gembet asia as a regional brand.</p>
+      <h3>Strong Community Engagement</h3>
+      <p>Any platform that has an online existence needs to build a loyal community. GEMBET actively engages users with promotions, gaming events, and continuous updates of the platform. Engaging with the community fosters trust among players and helps maintain users' engagement with the platform.</p>
+      <h3>Continuous Innovation</h3>
+      <p>Changes in technology are fast and the existence of successful platforms depends on changing user expectations. GEMBET regularly introduces new gaming titles, improved mobile features, updated interfaces, and enhanced security systems. The innovations help to keep the platform relevant in Singapore and the rest of Asia.</p>
+    </article>
+
+    <!-- PAGE 6 -->
+    <article class="page-card">
+      <div class="page-number">Page 06</div>
+      <h2>Benefits of Choosing GEMBET</h2>
+      <p>Players continue to love gembet sg for online entertainment for a couple of reasons.</p>
+      <h3>Convenient Access</h3>
+      <p>The principle benefit of online gaming is availability. Users are able to get entertainment from anywhere that they can have an internet connection. GEMBET simplifies the action of players to:</p>
+      <ul>
+        <li>Access games quickly</li>
+        <li>Enjoy convenient use of mobile devices</li>
+        <li>Discover various types of games</li>
+        <li>Enjoy entertainment at any time</li>
+      </ul>
+      <h3>Diverse Entertainment Options</h3>
+      <p>Unlike platforms that have a limited number of games, gembet casino has a vast selection of gaming experiences to choose from. The players can play as either:</p>
+      <ul>
+        <li>Slot games</li>
+        <li>Live dealer games</li>
+        <li>Table games</li>
+        <li>Interactive features</li>
+      </ul>
+      <p>The variety ensures that the game remains fresh and exciting.</p>
+      <h3>Reliable User Support</h3>
+      <p>Customer support is an important contributor to an excellent user experience. GEMBET aims to be responsive in assisting with account-related questions, technical support, payment inquiries, and general platform guidance. Reliable support is a key factor in player satisfaction, which will lead to loyalty.</p>
+      <h3>Responsible Gaming and Safety</h3>
+      <p>Responsible gaming is an important aspect of online gaming, particularly as it becomes more popular. GEMBET encourages playing games in a balanced way and encourages responsible participation. A safe gaming environment helps to ensure that the games remain safe and fun.</p>
+    </article>
+
+    <!-- PAGE 7 -->
+    <article class="page-card">
+      <div class="page-number">Page 07</div>
+      <h2>Responsible Gaming &amp; the Future of GEMBET</h2>
+      <p>Some of the measures to ensure responsible gaming may involve:</p>
+      <ul>
+        <li>Account management tools</li>
+        <li>Time control features</li>
+        <li>Secure verification systems</li>
+        <li>Educational gaming resources</li>
+      </ul>
+      <p>The focus on safety further enhances gembet asia's reputation for providing trusted entertainment platforms.</p>
+      <h3>Future of GEMBET in the Online Gaming Industry</h3>
+      <p>Overall, the future of online gaming in Asia is bright, promising further technological improvements, enhanced connectivity, and a growing range of digital entertainment options. GEMBET is well poised to take advantage of the following trends in the industry:</p>
+      <ul>
+        <li>Growing popularity of mobile games</li>
+        <li>Growth of casino experiences with live casinos</li>
+        <li>Improved graphics and gameplay</li>
+        <li>Faster online connectivity</li>
+        <li>Allow for more user-specific customization</li>
+      </ul>
+      <p>With the ever-changing expectations of users, gembet singapore is anticipated to release even more innovative features. The future trajectory of this industry could also be influenced by such technological advancements as artificial intelligence, improved security features, and immersive gaming technologies.</p>
+      <h3>Final Thoughts</h3>
+      <p>GEMBET's reputation has been expanding in the online gaming and entertainment sector, providing users with a seamless experience, a variety of games, and a consistent performance. Whether you're a fan of engaging gembet slot machines or seeking the immersive experience of a live casino, the platform has something to cater to everyone in Singapore and Asia.</p>
+      <p>As gembet asia continues to expand, it's clear that there's a growing need for modern, convenient, and secure online entertainment options. GEMBET's emphasis on innovation, mobile compatibility, and player satisfaction places it well to stand out in the dynamic digital gaming industry.</p>
+      <p>From exploring gembet casino games, enjoying mobile-friendly slots, to discovering new entertainment opportunities, GEMBET consistently offers a dynamic and engaging online experience. With the online gaming sector growing ever more, gembet sg and gembet singapore will continue to be significant players in the market, offering players a quality online gaming experience in Asia.</p>
+    </article>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <img class="footer-logo"
+         src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhd_cli3Ec8mXEvBuZlb7NsDn2kQXlBV-u-_-sWCxs7zM_CtFM-jNVdYPvAyoZ4Tv8WUkUfoMTunvpNsxPze5q4qj7zF0vKQuw2oVHK5ViEC2um3RzNuLN2MAIHT02z7VV3yKHDLG4-QlxrPebJDrFl9dPRaYi2Fima1HdCL7v2vzbbC0vSWyuf94BuggU/s320/a-2%20copy.png"
+         alt="GEMBET" />
+    <p class="footer-tagline">Asia's Premier Online Gaming Destination</p>
+    <p class="footer-text">GEMBET offers a secure, innovative, and entertaining online gaming platform for players across Singapore and Asia. Experience the best in live casino, slots, and digital entertainment.</p>
+    <div class="footer-links">
+      <a href="https://gembetasia.sg" rel="dofollow">Home</a>
+      <a href="https://gembetasia.sg" rel="dofollow">Casino Games</a>
+      <a href="https://gembetasia.sg" rel="dofollow">Slot Games</a>
+      <a href="https://gembetasia.sg" rel="dofollow">Live Casino</a>
+      <a href="https://gembetasia.sg" rel="dofollow">Promotions</a>
+    </div>
+    <p class="footer-bottom">&copy; 2026 GEMBET Asia. All Rights Reserved. | <a href="https://gembetasia.sg" rel="dofollow">gembetasia.sg</a></p>
+  </footer>
+
+</body>
+</html>
